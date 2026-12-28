@@ -34,7 +34,7 @@ Researcher & engineer working on **AI for Science** (protein design, virtual-cel
 - **[foldbench](https://github.com/0G-Bhqc/foldbench)** · **[ResidueTrace](https://github.com/0G-Bhqc/ResidueTrace)** · **[av-align](https://github.com/0G-Bhqc/av-align)** — Focused verification toolkits for structure-prediction scoring, mmCIF residue auditing, and audio-visual token alignment.
 
 #### 3D Graphics Engineering
-- **[China_Tower](https://github.com/0G-Bhqc/China_Tower)** — High-precision interactive 3D showcase of classical Chinese pavilions (Yueyang Tower, Yellow Crane Tower, Pavilion of Prince Teng) built with TypeScript & Three.js.
+- **[China_Tower](https://github.com/0G-Bhqc/China_Tower)** ([Live Demo](https://0g-bhqc.github.io/China_Tower/)) — High-precision interactive 3D showcase of classical Chinese pavilions (Yueyang Tower, Yellow Crane Tower, Pavilion of Prince Teng) built with TypeScript & Three.js.
 
 ---
 
