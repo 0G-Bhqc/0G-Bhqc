@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://0g-bhqc.github.io/"><img src="https://img.shields.io/badge/Interactive_3D_Homepage-0g--bhqc.github.io-111316?style=for-the-badge&logo=webgl&logoColor=38BDF8" alt="Interactive 3D Homepage"/></a>
   <a href="https://0g-bhqc.github.io/China_Tower/"><img src="https://img.shields.io/badge/3D_Live_Demo-China__Tower-0EA5E9?style=for-the-badge&logo=threedotjs&logoColor=white" alt="China Tower Demo"/></a>
   <img src="https://img.shields.io/badge/Focus-LLM_%7C_Agents_%7C_AI4S_%7C_RL_%7C_ML-6366F1?style=for-the-badge" alt="Focus Areas"/>
   <img src="https://img.shields.io/badge/Merged_PRs-5_in_lmms--eval-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Merged PRs"/>
