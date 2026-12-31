@@ -1,6 +1,8 @@
-### Jihui Guo (`0G-Bhqc`)
-
-Student and curiosity-driven learner exploring **LLMs, Agents, AI4S (Life Sciences), RL, and ML**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="0G-Bhqc GitHub profile card" src="dark_mode.svg" width="100%" />
+</picture>
 
 > **Interactive 3D Homepage (WebGL2 · Live Equations & Plots):** **[`https://0g-bhqc.github.io/`](https://0g-bhqc.github.io/)**
 
@@ -10,12 +12,16 @@ Student and curiosity-driven learner exploring **LLMs, Agents, AI4S (Life Scienc
 
 | Repository | PR | Summary | Status |
 | :--- | :--- | :--- | :--- |
-| **EvolvingLMMs-Lab/lmms-eval** | [#1742](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1742) · [#1720](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1720) · [#1683](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1683) · [#1679](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1679) · [#1678](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1678) | Bounded video/audio timing, HF chat processor inputs, MMT frame expansion, MCQ extraction | 5 Merged |
+| **EvolvingLMMs-Lab/lmms-eval** | [#1742](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1742) · [#1720](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1720) · [#1683](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1683) · [#1679](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1679) · [#1678](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1678) | Bounded video/audio timing, HF chat processor inputs, MMT frame expansion, MCQ extraction | **5 Merged** |
+| **3dmol/3Dmol.js** | [#884](https://github.com/3dmol/3Dmol.js/pull/884) | Keep reverse `CONECT` bonds to the first PDB atom (index `0`) + 5 Jest tests | **Merged** |
 | **project-gemmi/gemmi** | [#487](https://github.com/project-gemmi/gemmi/pull/487) | Preserve `SEQADV` / `_struct_ref_seq_dif` annotations across PDB/mmCIF conversion (C++ + nanobind) | Under Review |
-| **dmlc/xgboost** | [#13054](https://github.com/dmlc/xgboost/pull/13054) | Raise explicit `XGBoostError` for `stratified=True` in `xgb.cv` on label-free `survival:aft` data | Under Review |
+| **molstar/molstar** | [#2148](https://github.com/molstar/molstar/pull/2148) · [#2155](https://github.com/molstar/molstar/pull/2155) | Rebuild instance culling grid after mesh-only bounds updates; split PDB `label_asym_id` on `TER` with `REMARK 350` | Under Review |
+| **EvolvingLMMs-Lab/lmms-eval** | [#2052](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2052) · [#2082](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2082) | Pin Video-TT & WenetSpeech tasks to intact HuggingFace Hub revisions (CI 3/3 + Colab T4 E2E) | Ready (CI Green) |
+| **dmlc/xgboost** | [#13054](https://github.com/dmlc/xgboost/pull/13054) | Raise explicit `XGBoostError` for `stratified=True` in `xgb.cv` on label-free `survival:aft` data | Under Review (CI Green) |
+| **Farama-Foundation/Gymnasium** | [#2007](https://github.com/Farama-Foundation/Gymnasium/pull/2007) | Add `AddWhiteNoise` vector render wrapper with docs and 15 unit tests | Under Review |
+| **open-compass/VLMEvalKit** | [#2095](https://github.com/open-compass/VLMEvalKit/pull/2095) | Stop NPMM `maximum_cut` from deduplicating vertices inside sets before duplicate validation | Under Review |
 | **Neywa-Labs/mlx-vlm** | [#2748](https://github.com/Neywa-Labs/mlx-vlm/pull/2748) | Sample video frames strictly inside requested start/end time intervals | Under Review |
 | **openmm/openmm** | [#5694](https://github.com/openmm/openmm/pull/5694) | Document large-structure index limits for PDB files | Under Review |
-| **EvolvingLMMs-Lab/lmms-eval** | [#2052](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2052) · [#2082](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2082) | Pin Video-TT & WenetSpeech tasks to intact HuggingFace Hub revisions | Draft (CI Green) |
 
 ---
 
