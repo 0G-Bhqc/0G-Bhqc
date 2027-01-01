@@ -18,7 +18,7 @@
 | **molstar/molstar** | [#2148](https://github.com/molstar/molstar/pull/2148) · [#2155](https://github.com/molstar/molstar/pull/2155) | Rebuild instance culling grid after mesh-only bounds updates; split PDB `label_asym_id` on `TER` with `REMARK 350` | Under Review |
 | **EvolvingLMMs-Lab/lmms-eval** | [#2052](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2052) · [#2082](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2082) | Pin Video-TT & WenetSpeech tasks to intact HuggingFace Hub revisions (CI 3/3 + Colab T4 E2E) | Ready (CI Green) |
 | **dmlc/xgboost** | [#13054](https://github.com/dmlc/xgboost/pull/13054) | Raise explicit `XGBoostError` for `stratified=True` in `xgb.cv` on label-free `survival:aft` data | Under Review (CI Green) |
-| **Farama-Foundation/Gymnasium** | [#2007](https://github.com/Farama-Foundation/Gymnasium/pull/2007) | Add `AddWhiteNoise` vector render wrapper with docs and 15 unit tests | Under Review |
+| **Farama-Foundation/Gymnasium** | [#2007](https://github.com/Farama-Foundation/Gymnasium/pull/2007) | Add `AddWhiteNoise` vector render wrapper with docs and 15 unit tests | Draft (upstream CI) |
 | **open-compass/VLMEvalKit** | [#2095](https://github.com/open-compass/VLMEvalKit/pull/2095) | Stop NPMM `maximum_cut` from deduplicating vertices inside sets before duplicate validation | Under Review |
 | **Neywa-Labs/mlx-vlm** | [#2748](https://github.com/Neywa-Labs/mlx-vlm/pull/2748) | Sample video frames strictly inside requested start/end time intervals | Under Review |
 | **openmm/openmm** | [#5694](https://github.com/openmm/openmm/pull/5694) | Document large-structure index limits for PDB files | Under Review |
