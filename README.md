@@ -13,15 +13,21 @@
 | Repository | PR | Summary | Status |
 | :--- | :--- | :--- | :--- |
 | **EvolvingLMMs-Lab/lmms-eval** | [#1742](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1742) · [#1720](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1720) · [#1683](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1683) · [#1679](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1679) · [#1678](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1678) | Bounded video/audio timing, HF chat processor inputs, MMT frame expansion, MCQ extraction | **5 Merged** |
+| **molstar/molstar** | [#2155](https://github.com/molstar/molstar/pull/2155) | Split PDB `label_asym_id` at `TER` records when `REMARK 350` assemblies are present | **Merged** |
 | **3dmol/3Dmol.js** | [#884](https://github.com/3dmol/3Dmol.js/pull/884) | Keep reverse `CONECT` bonds to the first PDB atom (index `0`) + 5 Jest tests | **Merged** |
-| **project-gemmi/gemmi** | [#487](https://github.com/project-gemmi/gemmi/pull/487) | Preserve `SEQADV` / `_struct_ref_seq_dif` annotations across PDB/mmCIF conversion (C++ + nanobind) | Under Review |
-| **molstar/molstar** | [#2148](https://github.com/molstar/molstar/pull/2148) · [#2155](https://github.com/molstar/molstar/pull/2155) | Rebuild instance culling grid after mesh-only bounds updates; split PDB `label_asym_id` on `TER` with `REMARK 350` | Under Review |
+| **LMCache/LMCache** | [#7955](https://github.com/LMCache/LMCache/pull/7955) | Reconnect native RESP worker sockets after peer disconnect | Under Review (CI Green) |
 | **EvolvingLMMs-Lab/lmms-eval** | [#2052](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2052) · [#2082](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2082) | Pin Video-TT & WenetSpeech tasks to intact HuggingFace Hub revisions (CI 3/3 + Colab T4 E2E) | Ready (CI Green) |
-| **dmlc/xgboost** | [#13054](https://github.com/dmlc/xgboost/pull/13054) | Raise explicit `XGBoostError` for `stratified=True` in `xgb.cv` on label-free `survival:aft` data | Under Review (CI Green) |
-| **Farama-Foundation/Gymnasium** | [#2007](https://github.com/Farama-Foundation/Gymnasium/pull/2007) | Add `AddWhiteNoise` vector render wrapper with docs and 15 unit tests | Draft (upstream CI) |
+| **molstar/molstar** | [#2148](https://github.com/molstar/molstar/pull/2148) · [#2165](https://github.com/molstar/molstar/pull/2165) | Rebuild instance culling grid after mesh-only bounds updates; suppress distance-inferred inter-unit bonds on heavy-atom steric clashes | Under Review |
+| **3dmol/3Dmol.js** | [#887](https://github.com/3dmol/3Dmol.js/pull/887) | Account for atom visual radii in `zoomTo` | Under Review |
+| **project-gemmi/gemmi** | [#487](https://github.com/project-gemmi/gemmi/pull/487) · [#553](https://github.com/project-gemmi/gemmi/pull/553) | Preserve `SEQADV` / `_struct_ref_seq_dif` annotations across PDB/mmCIF conversion (C++ + nanobind); disable default IPO for MSVC >= 19.50 | Under Review |
+| **Electrostatics/apbs** | [#361](https://github.com/Electrostatics/apbs/pull/361) | Fix Python reference leaks in legacy `getForces` binding | Under Review |
+| **openmm/openmm** | [#5694](https://github.com/openmm/openmm/pull/5694) | Document large-structure index limits for PDB files | Under Review |
+| **dmlc/xgboost** | [#13054](https://github.com/dmlc/xgboost/pull/13054) · [#13088](https://github.com/dmlc/xgboost/pull/13088) | Raise explicit `XGBoostError` for label-free stratified `xgb.cv`; invalidate stale `approx` DMatrix sketches on constant-hessian objectives | Under Review |
+| **unum-cloud/USearch** | [#875](https://github.com/unum-cloud/USearch/pull/875) | Preserve duplicate-vector reachability and ring diversity across `refine()` rounds | Under Review |
+| **skylight-org/skylight-research** | [#103](https://github.com/skylight-org/skylight-research/pull/103) | Re-enable Bandit in CI and resolve `sparse_attention_hub` security findings | Under Review |
 | **open-compass/VLMEvalKit** | [#2095](https://github.com/open-compass/VLMEvalKit/pull/2095) | Stop NPMM `maximum_cut` from deduplicating vertices inside sets before duplicate validation | Under Review |
 | **Neywa-Labs/mlx-vlm** | [#2748](https://github.com/Neywa-Labs/mlx-vlm/pull/2748) | Sample video frames strictly inside requested start/end time intervals | Under Review |
-| **openmm/openmm** | [#5694](https://github.com/openmm/openmm/pull/5694) | Document large-structure index limits for PDB files | Under Review |
+| **Farama-Foundation/Gymnasium** | [#2007](https://github.com/Farama-Foundation/Gymnasium/pull/2007) | Add `AddWhiteNoise` vector render wrapper with docs and 15 unit tests | Draft (upstream CI) |
 
 ---
 

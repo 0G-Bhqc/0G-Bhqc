@@ -99,12 +99,38 @@ def gh_get(url: str) -> dict | None:
         return None
 
 
+def _repo_short_name(item: dict) -> str:
+    repo_url = item.get("repository_url", "")
+    return repo_url.rsplit("/", 1)[-1] if repo_url else "repo"
+
+
+def _format_repo_counts(items: list[dict], max_len: int = 34) -> str:
+    counts: dict[str, int] = {}
+    for item in items:
+        name = _repo_short_name(item)
+        counts[name] = counts.get(name, 0) + 1
+    ordered = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0].lower()))
+    parts: list[str] = []
+    for name, cnt in ordered:
+        token = f"{name} ×{cnt}" if cnt > 1 else name
+        candidate = ", ".join(parts + [token])
+        if len(candidate) <= max_len:
+            parts.append(token)
+        else:
+            if parts:
+                parts.append("...")
+            break
+    return ", ".join(parts)
+
+
 def fetch_stats() -> dict:
     today = dt.date.today()
     created = dt.date(2025, 8, 18)
-    public_repos = 26
-    merged_upstream = 6
-    open_upstream = 10
+    public_repos = 29
+    merged_upstream = 7
+    merged_detail = "lmms-eval ×5, 3Dmol.js, molstar"
+    open_upstream = 17
+    open_detail = "16 review, 1 draft · 13 repos"
 
     user = gh_get(f"https://api.github.com/users/{USERNAME}")
     if user:
@@ -116,13 +142,24 @@ def fetch_stats() -> dict:
         f"https://api.github.com/search/issues?q=author:{USERNAME}+type:pr+is:merged+-user:{USERNAME}&per_page=100"
     )
     if merged and "items" in merged:
-        merged_upstream = len(merged["items"])
+        items = merged["items"]
+        merged_upstream = len(items)
+        if items:
+            merged_detail = _format_repo_counts(items)
 
     opened = gh_get(
         f"https://api.github.com/search/issues?q=author:{USERNAME}+type:pr+is:open+-user:{USERNAME}&per_page=100"
     )
     if opened and "items" in opened:
-        open_upstream = len(opened["items"])
+        items = opened["items"]
+        open_upstream = len(items)
+        open_draft = sum(1 for it in items if it.get("draft"))
+        open_ready = open_upstream - open_draft
+        open_repos = len({_repo_short_name(it) for it in items})
+        if open_draft:
+            open_detail = f"{open_ready} review, {open_draft} draft · {open_repos} repos"
+        else:
+            open_detail = f"{open_ready} review · {open_repos} repos"
 
     days = max(0, (today - created).days)
     years, rem = divmod(days, 365)
@@ -133,7 +170,9 @@ def fetch_stats() -> dict:
         "today": today.isoformat(),
         "public_repos": public_repos,
         "merged_upstream": merged_upstream,
+        "merged_detail": merged_detail,
         "open_upstream": open_upstream,
+        "open_detail": open_detail,
     }
 
 
@@ -282,9 +321,9 @@ def build_svg(theme_name: str, grid: list[list[tuple[str, float]]], stats: dict)
 
     oss_rows = [
         ("repos", f"{stats['public_repos']} public", t["fg"]),
-        ("merged PRs", f"{stats['merged_upstream']} upstream (lmms-eval ×5, 3Dmol.js ×1)", t["accent2"]),
-        ("open PRs", f"{stats['open_upstream']} reviewable (gemmi, molstar ×2, ...)", t["warn"]),
-        ("active", "xgboost · Gymnasium · VLMEvalKit · mlx-vlm", t["fg"]),
+        ("merged PRs", f"{stats['merged_upstream']} upstream ({stats['merged_detail']})", t["accent2"]),
+        ("open PRs", f"{stats['open_upstream']} open ({stats['open_detail']})", t["warn"]),
+        ("active", "xgboost · LMCache · USearch · gemmi · APBS", t["fg"]),
         ("flagship", "China_Tower (WebGL2) · wellsafe-cell", t["fg"]),
     ]
     for i, (k, v, c) in enumerate(oss_rows):
